@@ -3,7 +3,7 @@
 ## Objective:  
 Elevate researchers to analyze microbial community for healthy aquaculture using amplicon sequencing. 
 
-## Notes:  
+## Everyone can take notes here:  
 https://public.etherpad-mozilla.org/p/aquaculture_lapaz_2017  
 
 ## Schedule:  
