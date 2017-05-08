@@ -1,4 +1,4 @@
-# Welcome to the shrimp metagenome workshop in La Paz, MX 2017!
+# Welcome to the aquaculture microbiome workshop in La Paz, MX 2017!
 
 ## Objective:  
 Elevate researchers to analyze microbial community for healthy shrimp aquaculture using amplicon sequencing. 
