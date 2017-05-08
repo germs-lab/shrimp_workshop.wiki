@@ -6,7 +6,7 @@ Elevate researchers to analyze microbial community for healthy shrimp aquacultur
 ## Schedule:  
 + Monday: 
     + Morning:   
-        + Introduction and goal (Fan Yang)   
+        + [Introduction and goal](https://github.com/germs-lab/shrimp_workshop/blob/master/shrimp_microbiome_lapaz_2017_intro.pdf) (Fan Yang)   
         + [Introduction to R](http://tracykteal.github.io/R-genomics/01-intro-to-R.html) (Fan Yang)   
         + General workflow of amplicon sequences processing (Phil Colgan)    
     + Afternoon:  
