@@ -1,18 +1,18 @@
 # Welcome to the aquaculture microbiome workshop in La Paz, MX 2017!
 
 ## Objective:  
-Elevate researchers to analyze microbial community for healthy shrimp aquaculture using amplicon sequencing. 
+Elevate researchers to analyze microbial community for healthy aquaculture using amplicon sequencing. 
 
 ## Schedule:  
 + Monday: 
     + Morning:   
         + [Introduction and goal](https://github.com/germs-lab/shrimp_workshop/blob/master/shrimp_microbiome_lapaz_2017_intro.pdf) (Fan Yang)   
-        + [Introduction to R](http://tracykteal.github.io/R-genomics/01-intro-to-R.html) (Fan Yang)   
+        + [Introduction to R](http://www.datacarpentry.org/R-ecology-lesson/01-intro-to-r.html) (Fan Yang)   
         + General workflow of amplicon sequences processing (Phil Colgan)    
     + Afternoon:  
         + [Data tidiness](https://jasonjwilliamsny.github.io/tidiness-genomics/) (Jared Flater)  
-        + Let's get tidy! 
-        + Basic data manipulation (Fan Yang)
+        + Let's get tidy: work with your own metadata! 
+        + [Basic data manipulation](http://www.datacarpentry.org/R-ecology-lesson/02-starting-with-data.html) (Fan Yang)
 + Tuesday:  
     + Morning:
         + [Introduction to phyloseq](https://joey711.github.io/phyloseq/import-data.html)
