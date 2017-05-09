@@ -18,9 +18,10 @@ https://public.etherpad-mozilla.org/p/aquaculture_lapaz_2017
         + [Basic data manipulation](http://www.datacarpentry.org/R-ecology-lesson/02-starting-with-data.html) (Fan Yang)
 + Tuesday:  
     + Morning: Phil scribing
-        + Brief introduction to community analysis  
+        + Summary and introduction  
         + [Introduction to phyloseq](https://joey711.github.io/phyloseq/import-data.html)
         + [Preprocessing using phyloseq](http://joey711.github.io/phyloseq/preprocess.html)   
+        + [Community distribution bar plot](http://joey711.github.io/phyloseq/plot_bar-examples.html)   
     + Afternoon: Jared scribing  
         + [Phyloseq for alpha diversity](http://joey711.github.io/phyloseq/plot_richness-examples.html) 
         + [Phyloseq for community analysis](http://joey711.github.io/phyloseq/distance.html)    
