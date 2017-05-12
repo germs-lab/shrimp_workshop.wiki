@@ -32,3 +32,4 @@ https://public.etherpad-mozilla.org/p/aquaculture_lapaz_2017
 + Friday:  
     + More work on your own!   
     + [Advanced data manipulation using dply](http://tracykteal.github.io/R-genomics/04-dplyr.html)   
+    + [DESeq2 with Phyloseq to compare abundance differences of organisms](http://joey711.github.io/phyloseq-extensions/DESeq2.html)    
